@@ -819,18 +819,11 @@ a:hover, a:focus {
 .container-fluid .book.session,
 .book.session,
 .book {
-  width: 175px !important;
-  max-width: 175px !important;
-  min-width: 175px !important;
-  margin-right: 10px !important;
-  margin-bottom: 10px !important;
-  margin-left: 0 !important;
   margin-top: 0 !important;
   padding: 0 !important;
   background: var(--ls-bg-card) !important;
   border: 1px solid var(--ls-border-card) !important;
   border-radius: var(--ls-radius-card) !important;
-  overflow: hidden !important;
   box-shadow: var(--ls-shadow-floating) !important;
   box-sizing: border-box !important;
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), 
@@ -844,8 +837,6 @@ a:hover, a:focus {
   .container-fluid .book.session,
   .book.session,
   .book {
-    width: calc(50% - 10px) !important;
-    max-width: calc(50% - 10px) !important;
     min-width: calc(50% - 10px) !important;
     margin-right: 10px !important;
     margin-bottom: 10px !important;
